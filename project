@@ -1,0 +1,24 @@
+correct_username = "admin"
+correct_password = "admin"
+
+for i in range(4):
+    username = input('Enter your username:').lower().strip()
+    if username != correct_username:
+        print('invalid username \n try again')
+        continue
+    else:
+        break
+else:
+    print('too many attempt')
+    exit()
+for i in range(4):
+    password = input('Enter your username:').lower().strip()
+    if password != correct_password:
+        print('invalid password \n try again')
+        continue
+    else:
+        print("login successful")
+        break
+else:
+    print('too many attempt try again')
+    exit()
